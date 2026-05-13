@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ethical Hacking - Cyber Learning Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ethical Hacking</h1>
+    <p>Authorized testing to find and fix vulnerabilities.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cia.html">CIA Triad</a>
+    <a href="osi.html">OSI Model</a>
+    <a href="protocols.html">Protocols</a>
+    <a href="network.html">Network Security</a>
+    <a href="cybersecurity.html">Cybersecurity</a>
+    <a href="hacking.html">Ethical Hacking</a>
+    <a href="cybercrime.html">Cybercrime</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section>
+    <h2>Definition</h2>
+    <p>Ethical hacking is the authorized practice of bypassing system security to identify potential data breaches and threats in a network. Ethical hackers use the same tools and techniques as malicious hackers, but with permission, to strengthen defenses.</p>
+
+    <h2>Types of Hackers</h2>
+    <ul>
+      <li><strong>White Hat:</strong> Ethical hackers who protect systems.</li>
+      <li><strong>Black Hat:</strong> Malicious hackers who exploit weaknesses.</li>
+      <li><strong>Gray Hat:</strong> Hackers who may break rules but without harmful intent.</li>
+    </ul>
+
+    <h2>Phases of Ethical Hacking</h2>
+    <ol>
+      <li>
+        <strong>Reconnaissance (Information Gathering)</strong>  
+        <p>The first phase where hackers collect as much information as possible about the target system. This includes domain details, IP addresses, employee information, and technologies used.</p>
+        <p><strong>Techniques:</strong> Google dorking, WHOIS lookup, social engineering, footprinting.</p>
+      </li>
+
+      <li>
+        <strong>Scanning</strong>  
+        <p>In this phase, hackers identify live hosts, open ports, and services running on the target system.</p>
+        <p><strong>Tools:</strong> Nmap (port scanning), Wireshark (packet analysis), Nessus (vulnerability scanning).</p>
+        <p><strong>Goal:</strong> Map the attack surface.</p>
+      </li>
+
+      <li>
+        <strong>Enumeration</strong>  
+        <p>Extracting detailed information such as usernames, machine names, shares, and services. This phase bridges scanning and exploitation.</p>
+        <p><strong>Techniques:</strong> SNMP enumeration, NetBIOS queries, LDAP queries.</p>
+      </li>
+
+      <li>
+        <strong>Exploitation</strong>  
+        <p>Attempting to exploit vulnerabilities found in the system. This is where penetration testing tools are used to gain access.</p>
+        <p><strong>Tools:</strong> Metasploit, SQLmap, Hydra.</p>
+        <p><strong>Example:</strong> Exploiting an SQL injection vulnerability to access a database.</p>
+      </li>
+
+      <li>
+        <strong>Privilege Escalation</strong>  
+        <p>Once inside, hackers attempt to gain higher-level access to the system (e.g., administrator or root privileges).</p>
+        <p><strong>Techniques:</strong> Exploiting weak configurations, kernel vulnerabilities.</p>
+      </li>
+
+      <li>
+        <strong>Maintaining Access</strong>  
+        <p>Hackers may install backdoors or Trojans to ensure they can return later. Ethical hackers test this to ensure systems can detect and prevent persistence.</p>
+      </li>
+
+      <li>
+        <strong>Covering Tracks</strong>  
+        <p>Malicious hackers erase logs to hide their activity. Ethical hackers simulate this to test log monitoring and forensic readiness.</p>
+      </li>
+
+      <li>
+        <strong>Reporting</strong>  
+        <p>The final phase where ethical hackers document all findings, vulnerabilities, exploited areas, and recommendations for fixing them.</p>
+        <p><strong>Deliverable:</strong> A penetration testing report with severity ratings and mitigation steps.</p>
+      </li>
+    </ol>
+
+    <h2>Tools of Ethical Hacking</h2>
+    <ul>
+      <li><strong>Nmap:</strong> Network scanning and port discovery.</li>
+      <li><strong>Wireshark:</strong> Packet sniffing and traffic analysis.</li>
+      <li><strong>Metasploit:</strong> Exploitation framework.</li>
+      <li><strong>Burp Suite:</strong> Web application testing.</li>
+      <li><strong>John the Ripper:</strong> Password cracking.</li>
+    </ul>
+
+    <h2>Examples</h2>
+    <p>Penetration testing engagements, bug bounty programs, and red team exercises are real-world applications of ethical hacking. For example, companies like Google and Facebook run bug bounty programs where ethical hackers are rewarded for reporting vulnerabilities.</p>
+  </section>
+
+  
+</body>
+</html>
